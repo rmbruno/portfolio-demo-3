@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumea Rituals — Skincare editorial premium</title>
+  <meta name="description" content="Landing page editorial fictícia para uma marca premium de skincare, com imagens autorais, estética vermelha, animações sutis e experiência responsiva em HTML, CSS e JavaScript puro." />
+  <meta name="theme-color" content="#e6002e" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="page-progress" data-progress aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Lumea Rituals - início">
+      <span class="brand-seal" aria-hidden="true">
+        <svg viewBox="0 0 48 48" focusable="false">
+          <circle cx="24" cy="24" r="21"></circle>
+          <path d="M15 30c10-2 17-8 20-18 3 11-1 21-12 25-4 1-7 0-8-7Z"></path>
+          <path d="M18 31c5-4 9-8 13-15"></path>
+        </svg>
+      </span>
+      <span class="brand-copy"><strong>Lumea</strong><small>Rituals</small></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu-toggle>
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Menu principal" data-nav>
+      <a href="#colecao">Coleção</a>
+      <a href="#ritual">Ritual</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#journal">Journal</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="bag-button" type="button" aria-label="Abrir sacola fictícia" aria-expanded="false" aria-controls="sacola" data-cart-button>
+        <span class="bag-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M7 9h10l-.7 10.2a2 2 0 0 1-2 1.8H9.7a2 2 0 0 1-2-1.8L7 9Z"></path>
+            <path d="M9 9V7a3 3 0 0 1 6 0v2"></path>
+          </svg>
+        </span>
+        <span class="bag-text">Sacola</span>
+        <strong data-cart-count>0</strong>
+      </button>
+      <a class="profile-card" href="#contato" aria-label="Perfil fictício da cliente Lumea">
+        <img src="assets/img/user-avatar.webp" alt="Avatar fictício de cliente Lumea" />
+        <span>Perfil</span>
+      </a>
+    </div>
+  </header>
+
+  <div class="bag-overlay" data-bag-overlay aria-hidden="true"></div>
+  <aside class="bag-drawer" id="sacola" data-bag-panel aria-label="Sacola fictícia" aria-hidden="true">
+    <div class="bag-drawer-head">
+      <div>
+        <span class="section-kicker">sacola ritual</span>
+        <h2>Sua seleção</h2>
+      </div>
+      <button type="button" aria-label="Fechar sacola" data-close-bag>×</button>
+    </div>
+    <div class="bag-items" data-bag-items>
+      <p class="bag-empty">Adicione produtos para montar um ritual fictício.</p>
+    </div>
+    <div class="bag-summary" data-bag-summary>0 itens selecionados</div>
+    <a class="bag-checkout" href="#contato">Finalizar ritual</a>
+  </aside>
+
+  <main id="conteudo">
+    <section class="hero-grid" aria-label="Apresentação da marca">
+      <article class="hero-portrait panel reveal" data-depth="0.08">
+        <span class="vertical-note">pele real</span>
+        <figure class="hero-image-frame image-frame">
+          <img src="assets/img/hero-model.webp" alt="Modelo em perfil com pele iluminada em composição editorial" />
+        </figure>
+        <div class="hero-caption">
+          <span>Ritual de pele</span>
+          <p>Texturas leves para hidratar, acalmar e devolver luminosidade sem esconder a pele.</p>
+        </div>
+        <a class="angled-btn" href="#colecao">Explorar coleção</a>
+      </article>
+
+      <article class="hero-red panel reveal">
+        <div class="watermark">Ritual</div>
+        <span class="micro-label">edição botânica</span>
+        <h1>Skincare que une ritual, textura e luminosidade real.</h1>
+        <div class="hero-product" aria-hidden="true">
+          <span class="orbital-line"></span>
+          <img src="assets/img/product-violet-cream.avif" alt="" />
+        </div>
+        <p>Uma linha fictícia de cuidados faciais criada para peles reais, rotinas simples e resultados que respeitam o tempo da sua pele.</p>
+      </article>
+    </section>
+
+    <section class="statement-section side-rails" id="ritual">
+      <div class="container statement-inner reveal">
+        <span class="section-kicker">pele real · ritual diário</span>
+        <h2>Desenhado para pele real, não para perfeição artificial.</h2>
+        <img class="floating-product" src="assets/img/product-herbal-serum.webp" alt="Frasco de sérum herbal Lumea" />
+        <p>Restauramos clareza, viço e conforto com fórmulas gentis, texturas sensoriais e uma rotina que cabe no dia a dia.</p>
+      </div>
+    </section>
+
+    <section class="section products-section" id="colecao">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">mais desejados</span>
+          <h2>Best-sellers Lumea</h2>
+        </div>
+        <div class="product-row" data-products aria-live="polite"></div>
+        <div class="center-actions reveal">
+          <a class="outline-btn" href="#contato">Ver coleção completa</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-strip" aria-label="Experiência sensorial Lumea">
+      <div class="container editorial-grid">
+        <figure class="editorial-photo reveal image-frame">
+          <img src="assets/img/editorial-user.webp" alt="Modelo com pele iluminada em composição editorial suave" />
+        </figure>
+        <div class="editorial-copy reveal">
+          <span class="section-kicker">sensorial sem excesso</span>
+          <h2>Um cuidado que aparece no toque, no viço e na constância.</h2>
+          <p>A estética da Lumea parte da pele como ela é: textura, poros, brilho natural e conforto. Cada produto foi pensado para criar uma rotina visualmente bonita e fácil de repetir.</p>
+          <div class="editorial-metrics" aria-label="Métricas fictícias da marca">
+            <span><strong>4</strong> passos essenciais</span>
+            <span><strong>98%</strong> textura leve*</span>
+          </div>
+          <small>*Métrica fictícia criada para demonstração visual do projeto.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section apart-section" id="diferenciais">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">nossos princípios</span>
+          <h2>O que nos torna diferentes</h2>
+        </div>
+
+        <div class="accordion" data-accordion>
+          <article class="accordion-item reveal is-open">
+            <button class="accordion-trigger" type="button" aria-expanded="true">
+              <span>01</span><strong>Filosofia de respeito à pele</strong><em>Cuidado que acompanha seu ritmo</em><b>+</b>
+            </button>
+            <div class="accordion-panel">
+              <p>A proposta da Lumea é fortalecer a barreira cutânea, evitar agressões desnecessárias e valorizar textura, poros e sinais naturais.</p>
+              <figure class="accordion-image image-frame"><img src="assets/img/hero-model.webp" alt="Detalhe editorial de pele luminosa" /></figure>
+            </div>
+          </article>
+
+          <article class="accordion-item reveal">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>02</span><strong>Eficácia controlada</strong><em>Resultados sem agressão</em><b>+</b>
+            </button>
+            <div class="accordion-panel">
+              <p>Ativos botânicos, hidratação em camadas e sensorial leve criam uma rotina consistente para quem prefere evolução real a promessas instantâneas.</p>
+              <figure class="accordion-image image-frame"><img src="assets/img/product-amber-emulsion.webp" alt="Frasco pump de emulsão facial Lumea" /></figure>
+            </div>
+          </article>
+
+          <article class="accordion-item reveal">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>03</span><strong>Rotina simples</strong><em>Menos etapas, mais intenção</em><b>+</b>
+            </button>
+            <div class="accordion-panel">
+              <p>Produtos pensados para combinar entre si: limpar, hidratar, proteger e devolver luminosidade sem transformar o cuidado em obrigação.</p>
+              <figure class="accordion-image image-frame"><img src="assets/img/model-lift.webp" alt="Modelo aplicando skincare com movimento de lifting facial" /></figure>
+            </div>
+          </article>
+
+          <article class="accordion-item reveal">
+            <button class="accordion-trigger" type="button" aria-expanded="false">
+              <span>04</span><strong>Performance equilibrada</strong><em>Beleza com conforto</em><b>+</b>
+            </button>
+            <div class="accordion-panel">
+              <p>Texturas de rápida absorção, acabamento macio e fragrância sutil para uma experiência premium sem exageros.</p>
+              <figure class="accordion-image image-frame"><img src="assets/img/product-aqua-drops.webp" alt="Frasco azul de gotas hidratantes Lumea" /></figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journal-section side-rails-light" id="journal">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">nosso journal</span>
+          <h2>Notas de cuidado</h2>
+        </div>
+        <div class="journal-grid">
+          <article class="journal-feature reveal">
+            <figure class="journal-image image-frame"><img src="assets/img/model-profile.webp" alt="Modelo em perfil com pele natural e acabamento iluminado" /></figure>
+            <h3>Como entender a barreira da pele</h3>
+            <p>A barreira cutânea é sensível ao clima, limpeza excessiva e rotina irregular. Aprenda sinais de desequilíbrio e como simplificar o cuidado.</p>
+            <a href="#contato">Ler artigo</a>
+          </article>
+
+          <article class="journal-card reveal">
+            <figure class="journal-image image-frame"><img src="assets/img/model-lift.webp" alt="Pessoa aplicando skincare no rosto" /></figure>
+            <h3>O creme perfeito não pesa</h3>
+            <p>Por que conforto, absorção e constância importam mais do que excesso de ativos.</p>
+            <a href="#contato">Ler artigo</a>
+          </article>
+
+          <article class="journal-card reveal">
+            <figure class="journal-image image-frame"><img src="assets/img/model-front.webp" alt="Modelo com pele luminosa olhando para frente" /></figure>
+            <h3>O glow natural começa no hábito</h3>
+            <p>Uma leitura fictícia sobre proteção diária, hidratação em camadas e pequenos rituais.</p>
+            <a href="#contato">Ler artigo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ritual-cta" id="contato">
+      <div class="container cta-inner reveal">
+        <span class="section-kicker">experiência sensorial</span>
+        <h2>Transforme cada cuidado em um momento de presença.</h2>
+        <div class="cta-product-cluster" aria-hidden="true">
+          <img src="assets/img/product-aqua-drops.webp" alt="" />
+          <img src="assets/img/product-violet-cream.avif" alt="" />
+          <img src="assets/img/product-herbal-serum.webp" alt="" />
+          <img src="assets/img/product-night-oil.webp" alt="" />
+        </div>
+        <p>Em uma rotina acelerada, skincare também pode ser pausa. Escolha um ritual, aplique com intenção e observe sua pele com gentileza.</p>
+        <form class="newsletter" data-newsletter novalidate>
+          <label for="email">Receba o guia fictício de ritual Lumea</label>
+          <div>
+            <input id="email" name="email" type="email" placeholder="seuemail@exemplo.com" required />
+            <button type="submit">Enviar</button>
+          </div>
+          <small data-form-message></small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <a href="#ritual">Sobre o ritual</a>
+        <a href="#colecao">Coleção</a>
+        <p>© 2026. Projeto fictício para portfólio.</p>
+      </div>
+      <div>
+        <p>contato@lumea.demo</p>
+        <p>+55 11 4000-0321</p>
+      </div>
+      <div>
+        <p>Segunda — Sexta</p>
+        <p>9:00 — 18:00</p>
+      </div>
+      <div>
+        <a href="#journal">Journal</a>
+        <a href="#contato">Newsletter</a>
+        <a href="README.md">README</a>
+      </div>
+    </div>
+    <strong class="footer-word">LUMEA</strong>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <button class="back-to-top" type="button" aria-label="Voltar ao topo" data-top>↑</button>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
